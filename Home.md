@@ -18,26 +18,26 @@ Goals
 
 `./borgrunner.py {yaml file} options [commands...]`
 
-`commands:`
-    `backup`
-    `prune`
-    `info`
-    `list`
+commands:
+    backup
+    prune
+    info
+    list
     
-    `not implimented yet:`
-        `check fullcheck, mount, umount, break-lock`
+not implimented yet:
+   check fullcheck, mount, umount, break-lock
 
-`options:        `
-  `-h, --help                            show help message`
-  `-P PASSWORD, --password PASSWORD      passphrase for repo keyfile, can override borgPass`
-  `-i                                    path to ssh key for remote repository, can override sshKey`
-  `-v, --verbose                         verbose mode`
-  `-l LOGPATH, --logpath LOGPATH         log path`
+options:
+  -h, --help                            show help message
+  -P PASSWORD, --password PASSWORD      passphrase for repo keyfile, can override borgPass
+  -i                                    path to ssh key for remote repository, can override sshKey
+  -v, --verbose                         verbose mode
+  -l LOGPATH, --logpath LOGPATH         log path
         
-example:        
-`    ./borgrunner.py borg.yaml info list `
-    `./borgrunner.py borg.yaml info backup info `
-    `./borgrunner.py borg.yaml list -P password -i /home/uid/.ssh/borg-key`
+example:
+    ./borgrunner.py borg.yaml info list 
+    ./borgrunner.py borg.yaml info backup info 
+    ./borgrunner.py borg.yaml list -P password -i /home/uid/.ssh/borg-key
 
 where 
 -i -> path to ssh private key for remote repo
